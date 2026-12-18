@@ -1,6 +1,6 @@
 # broccolines
 
-My public repositories, grouped by category.
+Public repositories, grouped by category.
 
 ## Core42
 - [Python04](https://github.com/broccolines/Python04)
@@ -11,7 +11,7 @@ No public repositories in this category yet.
 ## Workshops (Vibecoding)
 - [vibecode-workshop-pingpong](https://github.com/broccolines/vibecode-workshop-pingpong)
 
-## Education (Bachelorarbeit)
+## Education
 No public repositories in this category yet.
 
 ## Projects
