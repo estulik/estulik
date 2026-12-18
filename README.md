@@ -1,10 +1,18 @@
-# Hi, I'm broccolines
+# broccolines
 
-I use this profile to share and organize my projects.
+My public repositories, grouped by category.
 
-## Python
+## Core42
 - [Python04](https://github.com/broccolines/Python04)
 
-## Other projects
-- [Html](https://github.com/broccolines/Html)
+## Piscine42
+No public repositories in this category yet.
+
+## Workshops (Vibecoding)
 - [vibecode-workshop-pingpong](https://github.com/broccolines/vibecode-workshop-pingpong)
+
+## Education (Bachelorarbeit)
+No public repositories in this category yet.
+
+## Projects
+- [Html](https://github.com/broccolines/Html)
